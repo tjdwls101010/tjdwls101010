@@ -10,7 +10,7 @@
 
 <table width="100%">
   <tr>
-    <td width="33%"><a href="https://github.com/tjdwls101010/Skill-Maker"><img width="100%" src="Images/1.%20Skill%20Maker.png" alt="Skill Maker"></a></td>
+    <td width="33%"><a href="https://github.com/tjdwls101010/Skill-Maker"><img width="100%" src="Images/Skill%20Maker.png" alt="Skill Maker"></a></td>
     <td width="33%"><a href="https://github.com/tjdwls101010/Bot-Maker"><img width="100%" src="Images/Bot%20Maker.png" alt="Bot Maker"></a></td>
     <td width="33%"><a href="https://github.com/tjdwls101010/Agentic-Delegate"><img width="100%" src="Images/Agentic%20Delegate.png" alt="Agentic Delegate"></a></td>
   </tr>
