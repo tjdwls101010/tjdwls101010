@@ -1,5 +1,12 @@
 <a href="https://github.com/tjdwls101010/Obsidian"><img width="100%" src="Images/header.png" alt="프로필 헤더"></a>
 
+<table width="100%">
+  <tr>
+    <td width="50%"><a href="https://github.com/tjdwls101010/Bot-Of-Invest"><img width="100%" src="Images/left.png" alt="Bot Of Invest"></a></td>
+    <td width="50%"><a href="https://github.com/tjdwls101010/History-Of-Invest"><img width="100%" src="Images/right.png" alt="History Of Invest"></a></td>
+  </tr>
+</table>
+
 <div align="center">
 
 <a href="https://tokscale.ai/u/tjdwls101010"><img width="100%" alt="Tokscale Stats for @tjdwls101010" src="https://tokscale.ai/api/embed/tjdwls101010/svg?color=halloween&graph=1&rank=percent&tokens=full&cost=full" /></a>
