@@ -37,7 +37,7 @@
     <td><a href="https://github.com/tjdwls101010/Agentic-Recast"><img width="100%" src="Images/12.%20Agentic%20Recast.png" alt="Agentic Recast"></a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/tjdwls101010/Ultra-Read"><img width="100%" src="Images/Agentic%20Documents.png" alt="Ultra Read"></a></td>
+    <td><a href="https://github.com/tjdwls101010/Ultra-Read"><img width="100%" src="Images/Ultra%20Read.png" alt="Ultra Read"></a></td>
     <td><a href="https://github.com/tjdwls101010/Agentic-Discord"><img width="100%" src="Images/Agentic%20Discord.png" alt="Agentic Discord"></a></td>
   </tr>
 </table>
