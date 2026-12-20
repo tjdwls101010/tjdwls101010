@@ -1,6 +1,4 @@
-<a href="https://github.com/tjdwls101010/Obsidian"><img width="100%" src="Images/header.png" alt="프로필 헤더"></a>
-
-<a href="https://github.com/tjdwls101010/Nonstop-Invest"><img width="50%" src="Images/left.png" alt="Nonstop Invest"></a><a href="https://github.com/tjdwls101010/History-Of-Invest"><img width="50%" src="Images/right.png" alt="History Of Invest"></a>
+<a href="https://github.com/tjdwls101010/Obsidian"><img width="50%" src="Images/header-left.png" alt="Obsidian"></a><a href="https://github.com/tjdwls101010/History-Of-Invest"><img width="50%" src="Images/header-right.png" alt="History Of Invest"></a>
 
 <div align="center">
 
