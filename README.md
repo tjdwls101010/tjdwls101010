@@ -41,5 +41,6 @@
   </tr>
   <tr>
     <td><a href="https://github.com/tjdwls101010/Agentic-Reverse"><img width="100%" src="Images/Agentic%20Reverse.png" alt="Agentic Reverse"></a></td>
+    <td><a href="https://github.com/tjdwls101010/Agentic-Computer"><img width="100%" src="Images/Agentic%20Computer.png" alt="Agentic Computer"></a></td>
   </tr>
 </table>
