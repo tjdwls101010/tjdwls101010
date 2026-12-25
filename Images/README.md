@@ -1,6 +1,6 @@
 # Images 갤러리
 
-`Images/` 폴더의 모든 이미지 32장입니다. 생성 시점을 알 수 있는 이미지는 앞쪽에 시간순으로, 시점을 알 수 없는 이미지는 뒤쪽에 같은 생성 배치끼리 모아 이어서 배치했습니다.
+`Images/` 폴더의 모든 이미지 33장입니다. 생성 시점을 알 수 있는 이미지는 앞쪽에 시간순으로, 시점을 알 수 없는 이미지는 뒤쪽에 같은 생성 배치끼리 모아 이어서 배치했습니다.
 
 > 이 파일은 `scripts/generate_gallery.py`로 자동 생성됩니다. GitHub Actions의 **Update Gallery** 워크플로를 수동 실행하면 새로 추가된 이미지가 반영됩니다.
 
@@ -14,3 +14,4 @@
 | <img src="Bot%20Maker.png" width="240" alt="Bot Maker.png"> | <img src="Skill%20Maker.png" width="240" alt="Skill Maker.png"> | <img src="left.png" width="240" alt="left.png"> | <img src="right.png" width="240" alt="right.png"> |
 | <img src="Ultra%20Read.png" width="240" alt="Ultra Read.png"> | <img src="Nonstop%20Invest.png" width="240" alt="Nonstop Invest.png"> | <img src="header-left.png" width="240" alt="header-left.png"> | <img src="header-right.png" width="240" alt="header-right.png"> |
 | <img src="setting.png" width="240" alt="setting.png"> | <img src="Nonstop%20Politics.png" width="240" alt="Nonstop Politics.png"> | <img src="Doocom%20Office.png" width="240" alt="Doocom Office.png"> | <img src="Agentic%20Reverse.png" width="240" alt="Agentic Reverse.png"> |
+| <img src="Agentic%20Frontend.png" width="240" alt="Agentic Frontend.png"> |  |  |  |
