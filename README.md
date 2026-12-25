@@ -37,7 +37,7 @@
   <tr>
     <td><a href="https://github.com/tjdwls101010/Agentic-SNS"><img width="100%" src="Images/10.%20Agentic%20SNS.png" alt="Agentic SNS"></a></td>
     <td><a href="https://github.com/tjdwls101010/Agentic-Discord"><img width="100%" src="Images/Agentic%20Discord.png" alt="Agentic Discord"></a></td>
-    <td><a href="https://github.com/tjdwls101010/Claude-Researcher"><img width="100%" src="Images/11.%20Agentic%20Research.jpg" alt="Agentic Research"></a></td>
+    <td><a href="https://github.com/tjdwls101010/Agentic-Frontend"><img width="100%" src="Images/Agentic%20Frontend.png" alt="Agentic Frontend"></a></td>
   </tr>
   <tr>
     <td><a href="https://github.com/tjdwls101010/Agentic-Reverse"><img width="100%" src="Images/Agentic%20Reverse.png" alt="Agentic Reverse"></a></td>
