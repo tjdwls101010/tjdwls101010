@@ -32,12 +32,12 @@
   <tr>
     <td><a href="https://github.com/tjdwls101010/Agentic-AppDesign"><img width="100%" src="Images/Agentic%20AppDesign.png" alt="Agentic AppDesign"></a></td>
     <td><a href="https://github.com/tjdwls101010/Agentic-Recast"><img width="100%" src="Images/12.%20Agentic%20Recast.png" alt="Agentic Recast"></a></td>
-    <td><a href="https://github.com/tjdwls101010/Agentic-Design"><img width="100%" src="Images/7.%20Agentic%20Design.jpg" alt="Agentic Design"></a></td>
+    <td><a href="https://github.com/tjdwls101010/Agentic-News"><img width="100%" src="Images/6.%20Agentic%20News.jpg" alt="Agentic News"></a></td>
   </tr>
   <tr>
+    <td><a href="https://github.com/tjdwls101010/Agentic-Design"><img width="100%" src="Images/7.%20Agentic%20Design.jpg" alt="Agentic Design"></a></td>
     <td><a href="https://github.com/tjdwls101010/Agentic-Video"><img width="100%" src="Images/8.%20Agentic%20Video.jpg" alt="Agentic Video"></a></td>
     <td><a href="https://github.com/tjdwls101010/Agentic-PPT"><img width="100%" src="Images/9.%20Agentic%20PPT.jpg" alt="Agentic PPT"></a></td>
-    <td><a href="https://github.com/tjdwls101010/Agentic-News"><img width="100%" src="Images/6.%20Agentic%20News.jpg" alt="Agentic News"></a></td>
   </tr>
   <tr>
     <td><a href="https://github.com/tjdwls101010/Agentic-SNS"><img width="100%" src="Images/10.%20Agentic%20SNS.png" alt="Agentic SNS"></a></td>
